@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo/releases).
 
+## v0.6.0 - Live Tag Colorizer
+
+- **The prompt colored as you type** - Danbooru tags in the colors of their category, LoRAs, embeddings and `__wildcards__` in their own color, in the positive and negative prompts of txt2img and img2img. Off by default: Settings > Tag Autocomplete > Live Tag Colorizer, then Reload UI. Ported from Prompt Studio Neo
+- **Autocomplete in img2img on reForge (Gradio 6)** - suggestions now also show up in img2img's prompts, which reForge only builds when the tab is first opened
+- **Faster start on reForge and A1111** - the extension no longer makes the WebUI load a checkpoint while the extensions are being loaded
+
 ## v0.5.5 - Forge Neo's New Presets
 
 - **LoRA filter and ANIMA prefix follow the UI preset again** - on a Forge Neo with the [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680), the preset list shows names such as *Z-Image-Turbo* instead of *zit*, which turned the architecture filter off and the ANIMA artist prefix to its fallback; both now read the preset's model, presets of your own from the **Preset Editor** included
