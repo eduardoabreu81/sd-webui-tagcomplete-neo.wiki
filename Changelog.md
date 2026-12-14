@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo/releases).
 
+## v0.6.1 - Colorizer Stays In Line
+
+- **The colored prompt no longer drifts away from what you type** - with Windows display scaling (125% and similar), some prompts wrapped a word on a different line in the colored layer than in the real text box. From there on, lines looked like they had extra spaces at the end and edits in the middle of the prompt showed up away from the cursor. The colorizer now measures the text box exactly, so both layers wrap the same way.
+
 ## v0.6.0 - Live Tag Colorizer
 
 - **The prompt colored as you type** - Danbooru tags in the colors of their category, LoRAs, embeddings and `__wildcards__` in their own color, in the positive and negative prompts of txt2img and img2img. Off by default: Settings > Tag Autocomplete > Live Tag Colorizer, then Reload UI. Ported from Prompt Studio Neo
