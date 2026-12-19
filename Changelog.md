@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo/releases).
 
+## v0.6.2 - LoRAs From Every LoRA Folder
+
+- **LoRAs kept outside `models/Lora` show up in the autocomplete** - LoRAs in the folders of `--lora-dirs`, and the ones Forge Neo shares with ComfyUI or A1111 through `--forge-ref-comfy-home`, `--forge-ref-comfy-yaml` or `--forge-ref-a1111-home`, were missing from the list. Every LoRA folder is now searched, in the same order Forge uses, and the preview thumbnails, the info `.json` and the trigger words come from those folders too ([#10](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo/issues/10), thanks to [@Cyril-lab1](https://github.com/Cyril-lab1))
+- **LoRA autocomplete works on reForge** - reForge keeps its LoRA folders as a list, and the extension found no LoRA there at all. It now reads reForge's own folder list, including the extra LoRA folders set in its settings.
+
 ## v0.6.1 - Colorizer Stays In Line
 
 - **The colored prompt no longer drifts away from what you type** - with Windows display scaling (125% and similar), some prompts wrapped a word on a different line in the colored layer than in the real text box. From there on, lines looked like they had extra spaces at the end and edits in the middle of the prompt showed up away from the cursor. The colorizer now measures the text box exactly, so both layers wrap the same way.
