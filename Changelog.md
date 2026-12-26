@@ -2,6 +2,14 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo/releases).
 
+## v0.7.0 - Live Tag Colorizer: Syntax and Weights
+
+- **The syntax is colored too** - weights, prompt editing, `BREAK` / `AND`, LoRAs, wildcards, variants and comments, each in its own color, and an unmatched bracket is underlined
+- **Weights you can see** - the text is shaded by its final weight: warm above 1, cool below 1
+- **Hires. fix prompts** - the colorizer now covers these boxes as well
+- **The hint of an empty prompt box is back** - it disappeared while the colorizer was on
+- **Right colors for your theme** - dark and light colors were swapped when the WebUI theme differed from the system theme
+
 ## v0.6.2 - LoRAs From Every LoRA Folder
 
 - **LoRAs kept outside `models/Lora` show up in the autocomplete** - LoRAs in the folders of `--lora-dirs`, and the ones Forge Neo shares with ComfyUI or A1111 through `--forge-ref-comfy-home`, `--forge-ref-comfy-yaml` or `--forge-ref-a1111-home`, were missing from the list. Every LoRA folder is now searched, in the same order Forge uses, and the preview thumbnails, the info `.json` and the trigger words come from those folders too ([#10](https://github.com/eduardoabreu81/sd-webui-tagcomplete-neo/issues/10), thanks to [@Cyril-lab1](https://github.com/Cyril-lab1))
